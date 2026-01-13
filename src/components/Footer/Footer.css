@@ -1,0 +1,30 @@
+.footer{
+    margin: 15px auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 0;
+    border-top: 1px solid #000F38;
+}
+.footer ul{
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 30px;
+    list-style: none;
+}
+
+
+
+/* ---------MEDIA QUERIES----------- */
+
+@media (max-width: 600px){
+    .footer{
+        flex-direction: column;
+        gap: 15px;
+        font-size: 14px;
+    }
+    .footer ul{
+        gap: 20px;
+    }
+}
